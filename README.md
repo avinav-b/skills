@@ -11,6 +11,7 @@ any other agent that reads [Agent Skills](https://agentskills.io).
 | [`human-pr-description`](skills/human-pr-description/SKILL.md) | "human PR" | Writes PR descriptions that show what behaves or looks different and why, with screenshots and visuals instead of code inventories. |
 | [`pr-session`](skills/pr-session/SKILL.md) | "PR session" | Has a fresh subagent critique the PR, responds, and repeats with a new agent each round until you converge. |
 | [`blind-ui-comparison`](skills/blind-ui-comparison/SKILL.md) | "blind UI comparison" | Sources the same screen from other apps, has 3 fresh critics rate them all blind against yours, and iterates until they all agree yours is best. |
+| [`ui-deslop`](skills/ui-deslop/SKILL.md) | "deslop the UI" | Audits every screen for AI slop (eyebrows, fake badges, purple gradients, card nesting, emoji, marketing copy) and cuts it, then has a fresh reviewer check that visitors can find what they need and the spacing is right. |
 | [`bye-bye`](skills/bye-bye/SKILL.md) | `/bye-bye` | Runs `dig-deep`, makes the fix, runs `pr-session` on it, and opens the PR with `human-pr-description`. |
 
 `bye-bye` calls `dig-deep`, `pr-session`, and `human-pr-description`. Install those too.
